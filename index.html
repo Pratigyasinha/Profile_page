@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pratigya Sinha | Resume</title>
+  <meta name="description" content="Pratigya Sinha — B.Tech CSE (AI). Portfolio / resume with projects, skills and contact information." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#1f3556;
+      --muted:#555;
+      --card-bg:#fff;
+      --page-bg:#f4f6fa;
+      --accent:#e0e0e0;
+      --left-width:32%;
+      --right-width:68%;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', "Cosmic Sans MS", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body{
+      background: var(--page-bg);
+      display:flex;
+      justify-content:center;
+      padding:40px 10px 120px;
+      color: #222;
+    }
+
+    .resume{
+      width:100%;
+      max-width:900px;
+      display:flex;
+      background:var(--card-bg);
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    /* LEFT SIDE */
+    .left{
+      width:var(--left-width);
+      background:var(--primary);
+      color:#fff;
+      padding:30px 25px;
+    }
+
+    .left h3{
+      margin-top:20px;
+      margin-bottom:10px;
+      font-size:14px;
+      font-weight:600;
+      border-bottom:1px solid rgba(255,255,255,0.14);
+      padding-bottom:8px;
+    }
+
+    .left p, .left li{
+      font-size:13px;
+      line-height:1.6;
+      list-style:none;
+      color: rgba(255,255,255,0.95);
+    }
+
+    .skills ul{
+      margin-top:10px;
+      padding-left:18px;
+    }
+
+    .skills ul li{
+      margin-bottom:6px;
+    }
+
+    .languages{
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      margin-top:15px;
+      align-items:center;
+    }
+
+    .lang-box{
+      text-align:center;
+      font-size:12px;
+      flex:1;
+    }
+
+    .circle{
+      width:55px;
+      height:55px;
+      border:4px solid rgba(255,255,255,0.9);
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      margin:6px auto;
+      font-weight:600;
+    }
+
+    .contact p{
+      margin-top:8px;
+      font-size:13px;
+      color: rgba(255,255,255,0.95);
+      word-break:break-word;
+    }
+
+    .contact a{
+      color:rgba(255,255,255,0.95);
+      text-decoration:none;
+    }
+
+    /* RIGHT SIDE */
+    .right{
+      width:var(--right-width);
+      padding:30px 40px;
+      background:var(--card-bg);
+    }
+
+    .header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+    }
+
+    .profile-photo{
+      text-align:center;
+      margin-bottom:12px;
+    }
+
+    .profile-photo img{
+      max-width:200px;
+      height:auto;
+      border-radius:8px;
+      object-fit:cover;
+      box-shadow:0 6px 18px rgba(31,53,86,0.08);
+    }
+
+    .header h1{
+      font-size:26px;
+      color:var(--primary);
+      letter-spacing:1px;
+      margin-bottom:6px;
+    }
+
+    .header p{
+      font-size:13px;
+      color:var(--muted);
+      margin:0;
+    }
+
+    .section{
+      margin-top:24px;
+    }
+
+    .section h2{
+      font-size:16px;
+      color:var(--primary);
+      border-bottom:2px solid var(--accent);
+      display:inline-block;
+      margin-bottom:10px;
+      padding-bottom:6px;
+    }
+
+    .job{
+      margin-top:12px;
+    }
+
+    .job-title{
+      display:flex;
+      justify-content:space-between;
+      font-size:14px;
+      font-weight:600;
+      color:#222;
+    }
+
+    .job ul{
+      padding-left:18px;
+      margin-top:8px;
+    }
+
+    .job ul li{
+      font-size:13px;
+      margin-bottom:6px;
+      color:#333;
+    }
+
+    /* responsive */
+    @media (max-width:800px){
+      .resume{
+        flex-direction:column;
+      }
+      .left, .right{
+        width:100%;
+      }
+      .left{
+        padding:20px;
+      }
+      .right{
+        padding:20px;
+      }
+      .header{
+        flex-direction:column;
+        align-items:flex-start;
+      }
+      .profile-photo img{
+        max-width:160px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="resume" role="region" aria-label="Resume of Pratigya Sinha">
+    <!-- LEFT PANEL -->
+    <aside class="left" aria-labelledby="about-heading">
+      <h3 id="about-heading">About Me</h3>
+      <p>
+        I am a Computer Science undergraduate specializing in Artificial Intelligence
+        at Parul University. As a fresher, I focus on strengthening fundamentals through
+        hands-on projects and continuous learning.
+      </p>
+
+      <h3>Skills</h3>
+      <div class="skills" aria-label="Skills list">
+        <ul>
+          <li>C Programming (Basics)</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript (Basics)</li>
+          <li>Web Development</li>
+          <li>Git & GitHub</li>
+          <li>VS Code</li>
+          <li>Problem Solving</li>
+        </ul>
+      </div>
+
+      <h3>Language</h3>
+      <div class="languages" aria-hidden="false">
+        <div class="lang-box">
+          <div class="circle">100%</div>
+          <div>Hindi</div>
+        </div>
+        <div class="lang-box">
+          <div class="circle">50%</div>
+          <div>English</div>
+        </div>
+      </div>
+
+      <h3>Contact</h3>
+      <div class="contact">
+        <p>📍 Gujarat | Bihar, India</p>
+        <p>📧 <a href="mailto:pratigya99732@gmail.com">pratigya99732@gmail.com</a></p>
+        <p>📞 <a href="tel:+919973241971">+91 99732 41971</a></p>
+        <p>🔗 <a href="https://github.com/Pratigyasinha" target="_blank" rel="noopener noreferrer">github.com/Pratigyasinha</a></p>
+      </div>
+    </aside>
+
+    <!-- RIGHT PANEL -->
+    <main class="right">
+      <div class="profile-photo">
+        <img src="assets/img/profile/profile_pic.jpeg" alt="Profile photo of Pratigya Sinha" loading="lazy" width="300" height="200">
+      </div>
+
+      <div class="header" role="region" aria-label="Name and title">
+        <div>
+          <h1>PRATIGYA <span style="font-weight:700">SINHA</span></h1>
+          <p>B.Tech – Computer Science & Engineering (AI)</p>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+
+        <div class="job">
+          <div class="job-title">
+            <span>Student Developer | Fresher</span>
+            <span>2025 – Present</span>
+          </div>
+          <ul>
+            <li>Built responsive portfolio website using HTML & CSS</li>
+            <li>Deployed projects on GitHub Pages</li>
+            <li>Practiced debugging and logical problem solving</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-title">
+            <span>Student Record Management System (C)</span>
+            <span></span>
+          </div>
+          <ul>
+            <li>Developed using C programming language</li>
+            <li>Implemented add, view, search and manage student records</li>
+            <li>Used structures and file handling</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <p><strong>Parul University, Gujarat</strong></p>
+        <p>Bachelor of Technology (B.Tech)</p>
+        <p>Computer Science & Engineering (Artificial Intelligence)</p>
+        <p>Present</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
